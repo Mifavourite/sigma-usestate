@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/sigma-usestate/static/css/main.f855e6bc.css",
+    "main.js": "/sigma-usestate/static/js/main.7a9b974e.js",
+    "static/js/453.457dbc16.chunk.js": "/sigma-usestate/static/js/453.457dbc16.chunk.js",
+    "index.html": "/sigma-usestate/index.html",
+    "main.f855e6bc.css.map": "/sigma-usestate/static/css/main.f855e6bc.css.map",
+    "main.7a9b974e.js.map": "/sigma-usestate/static/js/main.7a9b974e.js.map",
+    "453.457dbc16.chunk.js.map": "/sigma-usestate/static/js/453.457dbc16.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.7a9b974e.js"
+  ]
+}
